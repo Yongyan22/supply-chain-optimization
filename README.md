@@ -1,5 +1,5 @@
 # Supply Chain Network Design Optimization under Demand Uncertainty
-
+![Network Solution](results/network_solution.png)
 > A two-stage optimization project for a multi-echelon supply chain: deterministic MILP baseline + stochastic programming extension
 
 **Author**: Yongyan Zhang (张雍岩)
@@ -148,3 +148,4 @@ This is a learning project, so I'll be honest about what was new to me and what 
 ---
 
 *If you are reviewing this as part of a research internship application or PhD inquiry, I am happy to walk through the code or discuss extensions. Email: yongyan2002@outlook.com*
+Add network image to README
