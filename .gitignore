@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Pyomo temp files
+*.lp
+*.nl
+*.sol
+*.pyomo.log
+
+# Optional: don't commit large solver logs
+glpk.log
